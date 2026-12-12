@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "features": [
+    "brand",
+    "model",
+    "body_type",
+    "fuel",
+    "transmission",
+    "year",
+    "mileage_km",
+    "engine_volume_l",
+    "engine_power_hp",
+    "owners"
+  ],
+  "split": [
+    468,
+    156,
+    156
+  ],
+  "interval": [
+    0.808571088103198,
+    1.2012941261526349
+  ],
+  "buyout_factor": 0.93,
+  "test": {
+    "MAE": 75632.12443140097,
+    "RMSE": 118538.00111409224,
+    "R2": 0.91440527512946,
+    "MAPE": 12.354193955589853,
+    "cost": 116485.58906313547,
+    "cost_k": 101901.56247152152,
+    "coverage": 82.05128205128204,
+    "within15": 66.66666666666666
+  },
+  "python": "3.13.15",
+  "sklearn": "1.9.1"
+}
